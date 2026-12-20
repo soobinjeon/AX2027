@@ -5,6 +5,16 @@
 - 목표 : 학부 LLM 서버의 API 키를 발급받고, Claude Code로 요청(바이브 코딩)하여 하루 안에 나만의 AI 프로그램 완성
 - 방식 : 설명 → 시범 프로젝트 → 개인 프로젝트 → 중간점검 → 제출
 
+## 다운로드
+
+아래 링크를 클릭하면 바로 내려받기 시작
+
+| 자료 | 다운로드 |
+| --- | --- |
+| 강의자료 (pptx) | [**강의자료 다운로드**](https://github.com/soobinjeon/AX2027/raw/main/AX%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%8B%A4%EC%A0%841_LLM%20API%EC%99%80%20%EB%B0%94%EC%9D%B4%EB%B8%8C%20%EC%BD%94%EB%94%A9.pptx) |
+| 스타터 키트 (zip) | [**스타터 키트 다운로드**](https://github.com/soobinjeon/AX2027/raw/main/starter_kit.zip) |
+| 전체 자료 (zip) | [**전체 다운로드**](https://github.com/soobinjeon/AX2027/archive/refs/heads/main.zip) → 시범 프로젝트 코드까지 모두 포함 |
+
 ## 구성
 
 | 파일 / 폴더 | 내용 |
