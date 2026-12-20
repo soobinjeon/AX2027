@@ -1,4 +1,4 @@
-# llm.py : 학부 LLM 서버(Qwen3.5)와 대화하는 코드 (수정하지 않고 그대로 사용)
+# llm.py : 학부 LLM 서버(Qwen)와 대화하는 코드 (수정하지 않고 그대로 사용)
 import base64
 import mimetypes
 import os
@@ -15,7 +15,7 @@ client = OpenAI(
     api_key=API_KEY,                           # API 키 (.env 파일)
     base_url="https://code.cu.ac.kr/llm/v1",   # 학부 LLM 서버 주소
 )
-MODEL = "Qwen/Qwen3.5-9B"   # 사용할 모델 이름
+MODEL = "Qwen/Qwen3.8-Flash-Next-FP8"   # 사용할 모델 이름 (목록 : python models.py)
 
 # 생각 모드 끄기 (더 빠른 답변)
 NO_THINK = {"chat_template_kwargs": {"enable_thinking": False}}

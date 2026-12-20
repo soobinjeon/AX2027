@@ -4,7 +4,7 @@ from llm import ask
 HINT = {
     "AuthenticationError": "API 키 확인 (.env 파일의 QWEN_API_KEY, 키 만료·정지 여부)",
     "APIConnectionError": "인터넷 연결 또는 서버 주소 확인",
-    "NotFoundError": "모델 이름 확인 (Qwen/Qwen3.5-9B)",
+    "NotFoundError": "모델 이름 확인 → python models.py로 목록 조회",
     "RateLimitError": "여러 명이 동시에 요청 중 → 잠시 후 다시 실행",
 }
 
