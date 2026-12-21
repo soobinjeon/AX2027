@@ -1,8 +1,8 @@
-# AX 프로젝트 실전 1 : LLM API와 바이브 코딩으로 AI 서비스 만들기
+# AX 프로젝트 실전 1 : AI 코딩 에이전트와 LLM 모델 API를 활용한 AI 서비스 개발
 
 대구가톨릭대학교 'AX 프로젝트 실전 1' 수업 자료 (Software&System Lab.)
 
-- 목표 : 학부 LLM 서버의 API 키를 발급받고, Claude Code로 요청(바이브 코딩)하여 하루 안에 나만의 AI 프로그램 완성
+- 목표 : 학부 LLM 서버의 API 키를 발급받고, AI 코딩 에이전트(Claude Code)에게 요청하여 하루 안에 나만의 AI 프로그램 완성
 - 방식 : 설명 → 시범 프로젝트 → 개인 프로젝트 → 중간점검 (발표, 제출물 없음)
 - 화면 : 자유 → Gradio(웹 화면), 콘솔(터미널) 프로그램 등 원하는 방식으로 선택
 - LLM : 학부 LLM 서버 `Qwen/Qwen3.8-Flash-Next-FP8` (기본)
@@ -13,7 +13,7 @@
 
 | 자료 | 다운로드 |
 | --- | --- |
-| 강의자료 (pptx) | [**강의자료 다운로드**](https://github.com/soobinjeon/AX2027/raw/main/AX%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%8B%A4%EC%A0%841_LLM%20API%EC%99%80%20%EB%B0%94%EC%9D%B4%EB%B8%8C%20%EC%BD%94%EB%94%A9.pptx) |
+| 강의자료 (pptx) | [**강의자료 다운로드**](https://github.com/soobinjeon/AX2027/raw/main/AX%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%8B%A4%EC%A0%841_AI%20%EC%BD%94%EB%94%A9%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EC%99%80%20LLM%20%EB%AA%A8%EB%8D%B8%20API.pptx) |
 | 스타터 키트 (zip) | [**스타터 키트 다운로드**](https://github.com/soobinjeon/AX2027/raw/main/starter_kit.zip) |
 | 전체 자료 (zip) | [**전체 다운로드**](https://github.com/soobinjeon/AX2027/archive/refs/heads/main.zip) → 시범 프로젝트 코드까지 모두 포함 |
 
@@ -21,7 +21,7 @@
 
 | 파일 / 폴더 | 내용 |
 | --- | --- |
-| `AX 프로젝트 실전1_LLM API와 바이브 코딩.pptx` | 강의자료 |
+| `AX 프로젝트 실전1_AI 코딩 에이전트와 LLM 모델 API.pptx` | 강의자료 |
 | `starter_kit.zip` | 실습용 스타터 키트 (압축 파일) → 수업 시간에 내려받아 사용 |
 | `starter_kit/` | 스타터 키트의 내용 (압축을 풀면 나오는 파일) |
 | `demo_meeting_notes/` | 시범 프로젝트 'AI 회의록 비서' 완성 코드 |
