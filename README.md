@@ -17,6 +17,12 @@
 | 스타터 키트 (zip) | [**스타터 키트 다운로드**](https://github.com/soobinjeon/AX2027/raw/main/starter_kit.zip) |
 | 전체 자료 (zip) | [**전체 다운로드**](https://github.com/soobinjeon/AX2027/archive/refs/heads/main.zip) → 공통 실습 코드까지 모두 포함 |
 
+## 프로젝트 공유
+
+수강생 프로젝트 공유를 위해 GitHub 주소를 수집하는 설문
+
+→ [**프로젝트 GitHub 주소 제출하기**](https://forms.gle/WypPMr8N7EdC4asK9)
+
 ## 구성
 
 | 파일 / 폴더 | 내용 |
