@@ -3,7 +3,7 @@
 대구가톨릭대학교 'AX 프로젝트 실전 1' 수업 자료 (Software&System Lab.)
 
 - 목표 : 학부 LLM 서버의 API 키를 발급받고, AI 코딩 에이전트(Claude Code)에게 요청하여 하루 안에 나만의 AI 프로그램 완성
-- 방식 : 설명 → 시범 프로젝트 → 개인 프로젝트 → 중간점검 (발표, 제출물 없음)
+- 방식 : 설명 → 공통 실습 → 개인 프로젝트 → 중간점검 (발표, 제출물 없음)
 - 화면 : 자유 → Gradio(웹 화면), 콘솔(터미널) 프로그램 등 원하는 방식으로 선택
 - LLM : 학부 LLM 서버 `Qwen/Qwen3.8-Flash-Next-FP8` (기본)
 
@@ -15,7 +15,7 @@
 | --- | --- |
 | 강의자료 (pptx) | [**강의자료 다운로드**](https://github.com/soobinjeon/AX2027/raw/main/AX%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%8B%A4%EC%A0%841_AI%20%EC%BD%94%EB%94%A9%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EC%99%80%20LLM%20%EB%AA%A8%EB%8D%B8%20API.pptx) |
 | 스타터 키트 (zip) | [**스타터 키트 다운로드**](https://github.com/soobinjeon/AX2027/raw/main/starter_kit.zip) |
-| 전체 자료 (zip) | [**전체 다운로드**](https://github.com/soobinjeon/AX2027/archive/refs/heads/main.zip) → 시범 프로젝트 코드까지 모두 포함 |
+| 전체 자료 (zip) | [**전체 다운로드**](https://github.com/soobinjeon/AX2027/archive/refs/heads/main.zip) → 공통 실습 코드까지 모두 포함 |
 
 ## 구성
 
@@ -24,7 +24,7 @@
 | `AX 프로젝트 실전1_AI 코딩 에이전트와 LLM 모델 API.pptx` | 강의자료 |
 | `starter_kit.zip` | 실습용 스타터 키트 (압축 파일) → 수업 시간에 내려받아 사용 |
 | `starter_kit/` | 스타터 키트의 내용 (압축을 풀면 나오는 파일) |
-| `demo_meeting_notes/` | 시범 프로젝트 'AI 회의록 비서' 완성 코드 |
+| `demo_meeting_notes/` | 공통 실습 'AI 회의록 비서' 완성 코드 |
 
 ### starter_kit
 
@@ -37,6 +37,7 @@
 | `.env.example` | API 키를 넣는 파일의 견본 |
 | `requirements.txt` | 필요한 라이브러리 목록 |
 | `기획서.md` | 프로젝트 기획서 양식 |
+| `sample_meeting.txt` | 공통 실습에서 사용하는 회의 메모 |
 
 ### demo_meeting_notes
 
@@ -77,7 +78,7 @@
 
 6. Claude Code에서 프로젝트 폴더를 열고 요청 시작
 
-## 시범 프로젝트 실행
+## 공통 실습 완성 코드 실행
 
 `demo_meeting_notes` 폴더에서 위 2~4번을 똑같이 진행한 뒤 실행
 
